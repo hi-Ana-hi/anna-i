@@ -46,6 +46,7 @@
           </form>
 
           <p class="contact-direct"><%= c.form.orEmail %> <a href="mailto:<%= c.email %>"><%= c.email %></a></p>
+          <p class="contact-direct"><%= c.form.orInstagram %> <a href="<%= c.instagram %>" target="_blank" rel="noopener">@anna_i.no</a></p>
         </div>
       </section>
 
@@ -64,6 +65,6 @@
       <button type="button" class="thanks-close"><%= c.form.close %></button>
     </dialog>
   </main>
-  <footer>© <%= year %> Anahí Sucarrat Johnsen · Oslo</footer>
+  <%- include('partials/footer') %>
 </body>
 </html>

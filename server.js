@@ -1,5 +1,6 @@
 const express = require('express');
 const path = require('path');
+const instagram = require('./instagram');
 
 const locales = {
   en: require('./locales/en'),
@@ -13,6 +14,7 @@ const content = {
   contact: require('./content/contact'),
   videos: require('./content/videos'),
   gallery: require('./content/gallery'),
+  privacy: require('./content/privacy'),
 };
 
 const app = express();
@@ -47,6 +49,7 @@ function renderPage(lang, page) {
       locales,
       siteUrl: SITE_URL,
       year: new Date().getFullYear(),
+      instagramPosts: page === 'home' ? instagram.getPosts() : [],
     });
   };
 }
@@ -58,6 +61,7 @@ for (const lang of Object.keys(locales)) {
     app.get(url(lang, page), renderPage(lang, page));
   }
 }
+app.get('/ig/:n', instagram.imageRoute); // Instagram-bilder, levert fra vår egen server
 app.get('/no', (req, res) => res.redirect(301, '/no/'));
 app.get('/es', (req, res) => res.redirect(301, '/es/'));
 // «Showreel» heter nå «Videoer» – gamle adresser sendes videre

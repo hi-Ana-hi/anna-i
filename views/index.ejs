@@ -43,12 +43,25 @@
     </div>
   </section>
 
-
-  <section class="home-contact">
-    <p class="soon"><%= t.soon %></p>
-    <a class="contact" href="mailto:johnsenanahi@gmail.com">johnsenanahi@gmail.com</a>
+<% if (instagramPosts.length) { %>
+  <section class="home-instagram" aria-labelledby="ig-heading">
+    <div class="gallery-head">
+      <h2 id="ig-heading" class="gallery-heading"><%= t.instagramHeading %></h2>
+      <a class="ig-handle" href="https://www.instagram.com/anna_i.no/" target="_blank" rel="noopener">@anna_i.no</a>
+    </div>
+    <ul class="gallery-strip ig-strip">
+<% instagramPosts.forEach(function (p) { %>
+      <li>
+        <a class="gallery-item ig-item" href="<%= p.href %>" target="_blank" rel="noopener">
+          <img src="<%= p.src %>" width="<%= p.w %>" height="<%= p.h %>" alt="<%= p.alt %>" loading="lazy" decoding="async">
+<% if (p.video) { %>          <span class="ig-play" aria-hidden="true"></span>
+<% } %>        </a>
+      </li>
+<% }) %>
+    </ul>
   </section>
+<% } %>
 
-  <footer>© <%= year %> Anahí Sucarrat Johnsen · Oslo</footer>
+  <%- include('partials/footer') %>
 </body>
 </html>

@@ -20,6 +20,7 @@ module.exports = {
     ],
   ],
   introMore: 'More about Anahí',
+  instagramHeading: 'From my Instagram',
   soon: 'Website under construction…',
   // Sidene i menyen: adresse (slug) og navn
   pages: {
@@ -28,6 +29,7 @@ module.exports = {
     videos: { slug: 'videos', label: 'Videos' },
     gallery: { slug: 'gallery', label: 'Gallery' },
     contact: { slug: 'contact', label: 'Contact' },
+    privacy: { slug: 'privacy', label: 'Privacy', hidden: true }, // ikke i menyen, lenke i bunnteksten
   },
   mainNavLabel: 'Main menu',
   menuOpen: 'Menu',

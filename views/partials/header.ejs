@@ -10,7 +10,7 @@
 
     <nav id="main-nav" class="main-nav" aria-label="<%= t.mainNavLabel %>">
       <ul>
-<% Object.keys(t.pages).forEach(function (key) { %>
+<% Object.keys(t.pages).filter(function (key) { return !t.pages[key].hidden; }).forEach(function (key) { %>
         <li><a href="<%= url(t.lang, key) %>" <%- key === page ? 'aria-current="page"' : '' %>><%= t.pages[key].label %></a></li>
 <% }) %>
       </ul>

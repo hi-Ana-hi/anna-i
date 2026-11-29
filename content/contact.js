@@ -2,6 +2,7 @@
 // Rediger fritt! <a href="…">…</a> gir lenke.
 
 const email = 'johnsenanahi@gmail.com';
+const instagram = 'https://www.instagram.com/anna_i.no/';
 const artesana = 'https://www.artesanaflamenco.no';
 const studioT = 'https://studio-texnaes.no/';
 // Bildet øverst (dempede farger, fra forestillingen «Tierra»)
@@ -17,6 +18,7 @@ const link = (href, text) => `<a href="${href}" target="_blank" rel="noopener">$
 module.exports = {
   en: {
     email,
+    instagram,
     // Kontaktskjema
     form: {
       formHeading: 'Write to me',
@@ -26,6 +28,7 @@ module.exports = {
       send: 'Send',
       sending: 'Sending…',
       orEmail: 'Prefer email? Write to me directly at',
+      orInstagram: 'Or follow me on Instagram:',
       thanksTitle: 'Thank you!',
       thanks: 'I’ll get back to you as soon as possible. Remember to check your spam folder. Sometimes my reply ends up there.',
       close: 'Close',
@@ -38,6 +41,7 @@ module.exports = {
   },
   no: {
     email,
+    instagram,
     // Kontaktskjema
     form: {
       formHeading: 'Skriv til meg',
@@ -47,6 +51,7 @@ module.exports = {
       send: 'Send',
       sending: 'Sender…',
       orEmail: 'Vil du heller sende e-post? Skriv direkte til',
+      orInstagram: 'Eller følg meg på Instagram:',
       thanksTitle: 'Takk!',
       thanks: 'Jeg svarer deg så fort som mulig. Husk å sjekke spam-mappen din. Noen ganger havner svaret mitt der.',
       close: 'Lukk',
@@ -59,6 +64,7 @@ module.exports = {
   },
   es: {
     email,
+    instagram,
     // Kontaktskjema
     form: {
       formHeading: 'Escríbeme',
@@ -68,6 +74,7 @@ module.exports = {
       send: 'Enviar',
       sending: 'Enviando…',
       orEmail: '¿Prefieres el correo? Escríbeme directamente a',
+      orInstagram: 'O sígueme en Instagram:',
       thanksTitle: '¡Gracias!',
       thanks: 'Te responderé lo antes posible. Recuerda revisar tu carpeta de spam: a veces mi respuesta termina allí.',
       close: 'Cerrar',

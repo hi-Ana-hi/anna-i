@@ -1,0 +1,22 @@
+<%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="page privacy-page">
+    <h1><%= t.pages[page].label %></h1>
+    <p class="contact-lead"><%= c.lead %></p>
+
+<% c.sections.forEach(function (s) { %>
+    <section class="privacy-section">
+      <h2><%= s.heading %></h2>
+<% s.body.forEach(function (para) { %>
+      <p><%- para %></p>
+<% }) %>
+    </section>
+<% }) %>
+
+    <p class="privacy-updated"><%= c.updated %></p>
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>
