@@ -12,6 +12,7 @@ const content = {
   about: require('./content/about'),
   contact: require('./content/contact'),
   videos: require('./content/videos'),
+  gallery: require('./content/gallery'),
 };
 
 const app = express();

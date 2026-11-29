@@ -1,0 +1,51 @@
+<%- include('partials/head') %>
+  <script src="/js/gallery.js" defer></script>
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="page gallery-page">
+    <h1><%= t.pages[page].label %></h1>
+    <p class="contact-lead"><%= c.lead %></p>
+
+<% c.sections.forEach(function (s) { %>
+    <section class="gallery-section" aria-labelledby="g-<%= s.key %>">
+      <div class="gallery-head">
+        <h2 id="g-<%= s.key %>" class="gallery-heading"><%= s.heading %> <span class="gallery-count"><%= s.photos.length %></span></h2>
+        <div class="strip-nav" hidden>
+          <button type="button" class="strip-prev" aria-label="<%= c.scrollPrev %>">‹</button>
+          <button type="button" class="strip-next" aria-label="<%= c.scrollNext %>">›</button>
+        </div>
+      </div>
+      <ul class="gallery-strip">
+<% s.photos.forEach(function (p) { %>
+        <li>
+          <!-- Uten JavaScript åpnes det store bildet som en vanlig lenke -->
+          <a class="gallery-item" href="/img/gallery/<%= p.name %>-2000.jpg" aria-label="<%= c.open %>"
+             data-credit="<%= p.credit ? c.photo + ': ' + p.credit : '' %>">
+            <img src="/img/gallery/<%= p.name %>-600.jpg" width="<%= p.w %>" height="<%= p.h %>"
+                 alt="<%= p.caption || s.heading %>" loading="lazy" decoding="async">
+          </a>
+<% if (p.caption) { %>
+          <p class="gallery-caption"><%= p.caption %></p>
+<% } %>
+        </li>
+<% }) %>
+      </ul>
+    </section>
+<% }) %>
+  </main>
+
+  <!-- Stort bilde (lysboks) -->
+  <dialog class="lightbox" aria-label="<%= t.pages[page].label %>">
+    <button type="button" class="lb-close" aria-label="<%= c.close %>">×</button>
+    <button type="button" class="lb-prev" aria-label="<%= c.prev %>">‹</button>
+    <figure>
+      <img class="lb-img" src="" alt="">
+      <figcaption class="lb-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-next" aria-label="<%= c.next %>">›</button>
+  </dialog>
+
+  <footer>© <%= year %> Anahí Sucarrat Johnsen · Oslo</footer>
+</body>
+</html>

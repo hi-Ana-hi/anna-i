@@ -933,3 +933,181 @@ footer {
   letter-spacing: 0.05em;
   color: var(--muted);
 }
+
+/* ---------- Galleri ---------- */
+.gallery-page { max-width: 76rem; box-sizing: content-box; }
+
+.gallery-section { margin-top: 4rem; }
+
+.gallery-heading {
+  font-family: 'Josefin Sans', var(--body);
+  font-weight: 200;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Filmstripe: én rad per seksjon som blas sidelengs */
+.gallery-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.gallery-heading { margin-bottom: 0; }
+
+.gallery-count {
+  margin-left: 0.6em;
+  font-family: var(--body);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+.strip-nav { display: flex; gap: 0.3rem; }
+.strip-nav[hidden] { display: none; }
+
+.strip-prev, .strip-next {
+  background: none;
+  border: 0;
+  color: var(--text);
+  font-size: 1.8rem;
+  font-weight: 200;
+  line-height: 1;
+  padding: 0 0.5rem;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.strip-prev:hover, .strip-next:hover,
+.strip-prev:focus-visible, .strip-next:focus-visible { opacity: 1; color: var(--pink); }
+.strip-prev:disabled, .strip-next:disabled { opacity: 0.15; cursor: default; color: var(--text); }
+
+.gallery-strip {
+  list-style: none;
+  padding: 0 0 0.8rem;
+  margin: 0;
+  display: flex;
+  gap: 0.8rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(138, 130, 121, 0.35) transparent;
+  /* Myk uttoning mot høyre: hint om at det er mer å se */
+  -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+  mask-image: linear-gradient(to right, #000 85%, transparent);
+}
+
+.gallery-strip.at-end {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.gallery-strip li { flex: none; scroll-snap-align: start; }
+
+.gallery-item { display: block; background: #000; }
+
+.gallery-item img {
+  display: block;
+  height: 17rem;
+  width: auto;
+  filter: grayscale(0.6) brightness(0.8);
+  transition: filter 0.4s ease;
+}
+
+.gallery-item:hover img,
+.gallery-item:focus-visible img { filter: none; }
+
+/* Liten bildetekst under hvert bilde – brytes innenfor bildets bredde */
+.gallery-caption {
+  width: 0;
+  min-width: 100%;
+  margin: 0.5rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .gallery-section { margin-top: 3rem; }
+  .gallery-strip { gap: 0.5rem; }
+  .gallery-item img { height: 12rem; }
+}
+
+/* Lysboks */
+.lightbox {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.lightbox::backdrop { background: rgba(11, 10, 9, 0.95); }
+
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+
+.lightbox figure {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 4.5rem;
+  box-sizing: border-box;
+}
+
+.lb-img {
+  max-width: 100%;
+  max-height: calc(100% - 2rem);
+  object-fit: contain;
+}
+
+.lb-caption {
+  margin-top: 0.8rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+.lb-close, .lb-prev, .lb-next {
+  position: absolute;
+  z-index: 1;
+  background: none;
+  border: 0;
+  color: var(--text);
+  font-size: 2.6rem;
+  line-height: 1;
+  font-weight: 200;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.lb-close:hover, .lb-prev:hover, .lb-next:hover,
+.lb-close:focus-visible, .lb-prev:focus-visible, .lb-next:focus-visible { opacity: 1; color: var(--pink); }
+
+.lb-close { top: 0.5rem; right: 0.5rem; }
+.lb-prev { left: 0.3rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 0.3rem; top: 50%; transform: translateY(-50%); }
+
+@media (max-width: 760px) {
+  .lightbox figure { padding: 3.5rem 0.5rem; }
+  .lb-prev, .lb-next { top: auto; bottom: 0.5rem; transform: none; }
+}
