@@ -11,7 +11,7 @@ module.exports = {
     lead: 'Her forklarer jeg hvilke personopplysninger som behandles når du besøker anna-i.no, og hvilke rettigheter du har.',
     sections: [
       { heading: 'Hvem er ansvarlig', body: [
-        `Behandlingsansvarlig er Anahí Sucarrat Johnsen, Oslo. Du når meg på ${mail}.`,
+        `Behandlingsansvarlig er Anahi Sucarrat Johnsen, Oslo. Du når meg på ${mail}.`,
       ] },
       { heading: 'Ingen informasjonskapsler eller sporing', body: [
         'Nettsiden bruker ikke informasjonskapsler (cookies), analyseverktøy, annonser eller sporing. Skrifter og bilder lastes fra nettsidens egen server, også bildene fra Instagram.',
@@ -43,7 +43,7 @@ module.exports = {
     lead: 'This page explains what personal data is processed when you visit anna-i.no, and what rights you have.',
     sections: [
       { heading: 'Who is responsible', body: [
-        `The data controller is Anahí Sucarrat Johnsen, Oslo, Norway. You can reach me at ${mail}.`,
+        `The data controller is Anahi Sucarrat Johnsen, Oslo, Norway. You can reach me at ${mail}.`,
       ] },
       { heading: 'No cookies or tracking', body: [
         'This website does not use cookies, analytics, advertising or tracking. Fonts and images are loaded from the website’s own server, including the images from Instagram.',
@@ -75,7 +75,7 @@ module.exports = {
     lead: 'Aquí explico qué datos personales se tratan cuando visitas anna-i.no y qué derechos tienes.',
     sections: [
       { heading: 'Responsable', body: [
-        `La responsable del tratamiento es Anahí Sucarrat Johnsen, Oslo, Noruega. Puedes escribirme a ${mail}.`,
+        `La responsable del tratamiento es Anahi Sucarrat Johnsen, Oslo, Noruega. Puedes escribirme a ${mail}.`,
       ] },
       { heading: 'Sin cookies ni seguimiento', body: [
         'Este sitio no utiliza cookies, herramientas de análisis, publicidad ni seguimiento. Las fuentes y las imágenes se cargan desde el propio servidor del sitio, también las imágenes de Instagram.',

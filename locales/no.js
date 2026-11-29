@@ -2,24 +2,24 @@ module.exports = {
   lang: 'no',
   path: '/no/',
   langName: 'Norsk',
-  title: 'Anahí Sucarrat Johnsen (Anai) – flamencodanser og koreograf i Oslo',
+  title: 'Anahi Sucarrat Johnsen (Anai) – flamencodanser og koreograf i Oslo',
   description:
-    'Anahí («Anai») Sucarrat Johnsen er flamencodanser, koreograf og pedagog med over 20 års erfaring fra Chile, Spania og Norge. Medgründer av Artesana Oslo Flamencoskole.',
+    'Anahi («Anai») Sucarrat Johnsen er flamencodanser, koreograf og pedagog med over 20 års erfaring fra Chile, Spania og Norge. Medgründer av Artesana Oslo Flamencoskole.',
   pronounce: 'uttales',
   tagline: 'Røtter i flamenco, samtiden i blikket',
   roles: ['Danser', 'Koreograf', 'Visuell artist', 'Pedagog'],
   // Kort intro på forsiden, med lenke til Om-siden
-  intro: 'Anahí bærer Norge og Chile i samme kropp. Men det sterkeste språket hun snakker, er flamenco, likevel ikke det eneste.',
+  intro: 'Anahi bærer Norge og Chile i samme kropp. Men det sterkeste språket hun snakker, er flamenco, likevel ikke det eneste.',
   introBody: [
     'I dag arbeider hun i skjæringspunktet mellom flamenco, samtidsdans, folke- og elektronisk musikk, en praksis forankret i tradisjonens formspråk, men drevet av en vedvarende nysgjerrighet på sjangeroverskridelser og nye uttrykk.',
     [
-      'Anahí ser skjønnhet der ting kolliderer, og navnet hennes bærer på nettopp en slik historie.',
+      'Anahi ser skjønnhet der ting kolliderer, og navnet hennes bærer på nettopp en slik historie.',
       'Det er hentet fra en legende hos guaraní-folket i Sør-Amerika: En ung kvinne ble tatt til fange av spanske kolonisatorer, bundet til et tre og brent. Neste morgen var treet dekket av ildrøde blomster, ceibo.',
-      'I dag danser en annen Anahí flamenco, en kunstform født av den samme typen kollisjon: andalusiske, mauriske, jødiske og spanske tradisjoner som møtte gitanos, Andalucías rom-folk. Et folk uten egen makt ga den hjertet sitt, lenge før Spania gjorde den til et nasjonalt symbol.',
-      'Anahí bærer begge historiene med seg, i navnet og i dansen.',
+      'I dag danser en annen Anahi flamenco, en kunstform født av den samme typen kollisjon: andalusiske, mauriske, jødiske og spanske tradisjoner som møtte gitanos, Andalucías rom-folk. Et folk uten egen makt ga den hjertet sitt, lenge før Spania gjorde den til et nasjonalt symbol.',
+      'Anahi bærer begge historiene med seg, i navnet og i dansen.',
     ],
   ],
-  introMore: 'Mer om Anahí',
+  introMore: 'Mer om Anahi',
   instagramHeading: 'Fra Instagram',
   soon: 'Nettsiden er under arbeid…',
   // Sidene i menyen: adresse (slug) og navn
