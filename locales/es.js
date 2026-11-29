@@ -12,7 +12,12 @@ module.exports = {
   intro: 'Anahí lleva Noruega y Chile en un mismo cuerpo. Pero el idioma más fuerte que habla es el flamenco, aunque no el único.',
   introBody: [
     'Hoy trabaja en la intersección entre el flamenco, la danza contemporánea, la música folclórica y la electrónica: una práctica arraigada en el lenguaje formal de la tradición, pero impulsada por una curiosidad constante por cruzar géneros y buscar nuevas formas de expresión.',
-    'Anahí ve belleza donde las cosas chocan, y su nombre lleva justamente una historia así. Proviene de una leyenda del pueblo guaraní de Sudamérica: una joven, capturada por los colonizadores españoles, fue quemada atada a un árbol. A la mañana siguiente, el árbol estaba cubierto de flores rojo fuego: el ceibo. Hoy otra Anahí baila flamenco, un arte creado por los gitanos de Andalucía, un pueblo sin poder, antes de que España lo convirtiera en su símbolo nacional. Anahí lleva ambas historias consigo: en su nombre y en su baile.',
+    [
+      'Anahí ve belleza donde las cosas chocan, y su nombre lleva justamente una historia así.',
+      'Proviene de una leyenda del pueblo guaraní de Sudamérica: una joven, capturada por los colonizadores españoles, fue atada a un árbol y quemada. A la mañana siguiente, el árbol estaba cubierto de flores rojo fuego: el ceibo.',
+      'Hoy otra Anahí baila flamenco, un arte nacido del mismo tipo de choque: tradiciones andaluzas, moriscas, judías y españolas que se encontraron con los gitanos, el pueblo romaní de Andalucía. Un pueblo sin poder propio le dio su corazón, mucho antes de que España lo convirtiera en símbolo nacional.',
+      'Anahí lleva ambas historias consigo: en su nombre y en su baile.',
+    ],
   ],
   introMore: 'Más sobre Anahí',
   soon: 'Página web en construcción…',

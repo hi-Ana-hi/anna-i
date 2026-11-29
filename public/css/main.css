@@ -603,6 +603,8 @@ footer {
   text-shadow: 0 1px 12px rgba(11, 10, 9, 0.8); /* ekstra lesbarhet oppå bildet */
 }
 
+.home-legend p + p { margin-top: 1.1em; }
+
 .home-more { position: relative; z-index: 2; text-align: center; margin-top: 2rem; } /* rett etter avsnitt 3 */
 
 /* «Under arbeid» og e-post nederst, sentrert */

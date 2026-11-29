@@ -17,12 +17,12 @@ module.exports = {
   no: {
     photo: { ...heroPhoto, alt: 'Svart-hvitt portrett av Anahí med hodet bøyd bakover og håret i bevegelse', credit: 'Foto: Osvaldo Labbe (Brvjo)' },
     lead:
-      'Verken helt norsk eller helt chilensk – og aldri bare én stil. Anahí er danser, koreograf, visuell artist og pedagog med over 20 år i flamenco.',
+      'Verken helt norsk eller helt chilensk, og aldri bare én stil. Anahí er danser, koreograf, visuell artist og pedagog med over 20 år i flamenco.',
     sections: [
       {
         heading: 'Røtter',
         paragraphs: [
-          'Anahí er født og oppvokst i Norge, med far fra en liten kystby som heter Kragerø og mor som kom fra Chile som politisk flyktning. Hun begynte på ballett som seksåring, men den ekte dansegleden ble formet på house- og ravescenen i Norge på slutten av 1990-tallet – en lidenskap som senere, utrolig nok, ledet til flamenco.',
+          'Anahí er født og oppvokst i Norge, med far fra en liten kystby som heter Kragerø og mor som kom fra Chile som politisk flyktning. Hun begynte på ballett som seksåring, men den ekte dansegleden ble formet på house- og ravescenen i Norge på slutten av 1990-tallet, en lidenskap som senere, utrolig nok, ledet til flamenco.',
           'Som 20-åring flyttet hun til Chile for å finne tilbake til sine chilenske røtter, og der tok kusinen hennes henne med på hennes første flamencoklasse. Det var kjærlighet ved første blikk. Fotarbeidet var perkussivt, hypnotisk, nesten rituelt. Hun kjente det igjen fra dansegulvet, ikke fra danseskolen. Sangen, tradisjonen og dybden i det hele kom senere. Flamenco ble en besettelse.',
           'Hun har aldri følt seg helt hjemme i én kategori, verken helt norsk eller helt chilensk, og i starten heller ingen typisk flamenca. Hun kom rett fra goth- og ravescenen med kort, svart hår og piercinger, og den blomstrete flamencokjolen føltes som et kostyme som tilhørte noen andre. Likevel dro hun til Sevilla, og studerte intensivt hos noen av Spanias fremste flamencodansere. Det som hadde føltes fremmed, ble selve fundamentet. Mer enn 20 år senere er flamenco hennes kunstneriske morsmål, språket hun tenker på, slik en forfatter tenker på morsmålet sitt.',
         ],
@@ -30,15 +30,15 @@ module.exports = {
       {
         heading: 'Koreografisk visjon',
         paragraphs: [
-          'Anahís arbeid som koreograf bygger på én grunnleggende overbevisning: vi er alltid mer enn merkelappen, eller boksen, vi putter oss selv i. Født mellom to land, to språk og flere kunstneriske tradisjoner har hun gjennom hele sitt virke kjent på å verken være det ene eller det andre – og har gradvis forstått at nettopp denne blandingen, dette «verken–eller», er styrken, ikke begrensningen.',
-          'Denne overbevisningen former hvordan hun skaper: ulike kunstneriske språk – flamenco, samtidsdans, folkedanstradisjoner, elektronisk musikk og det filmiske blikket – får eksistere side om side i samme kropp og samme verk, uten krav om å smelte sammen til én ren stil. Hun drives av nysgjerrighet på det uventede, det mørke, det rare og det bisarre, og vender stadig tilbake til naturen som inspirasjonskilde. Med eksperimentelt kunstnerisk mot utforsker hun flamencoens grenser, uten å miste forankringen i tradisjonen.',
-          'Anahí ser kunst i alt: i naturen, i mennesker, i dyr, i kreativiteten bak ethvert skapende uttrykk. For henne er koreografi en måte å utforske identitet på – ikke som noe fastlåst, men som en pågående metamorfose. Vi er alltid i ferd med å bli til. Det som føles usikkert eller uferdig, er ikke et nederlag, det er selve forvandlingen, slik puppen ikke er en feil, men den nødvendige veien til vinger. Ingenting forblir som det var. Alt forvandles.',
+          'Anahís arbeid som koreograf bygger på én grunnleggende overbevisning: vi er alltid mer enn merkelappen, eller boksen, vi putter oss selv i. Født mellom to land, to språk og flere kunstneriske tradisjoner har hun gjennom hele sitt virke kjent på å verken være det ene eller det andre, og har gradvis forstått at nettopp denne blandingen, dette «verken–eller», er styrken, ikke begrensningen.',
+          'Denne overbevisningen former hvordan hun skaper. Flamenco, samtidsdans, folkedanstradisjoner, elektronisk musikk og det filmiske blikket får eksistere side om side i samme kropp og samme verk, uten krav om å smelte sammen til én ren stil. Hun drives av nysgjerrighet på det uventede, det mørke, det rare og det bisarre, og vender stadig tilbake til naturen som inspirasjonskilde. Med eksperimentelt kunstnerisk mot utforsker hun flamencoens grenser, uten å miste forankringen i tradisjonen.',
+          'Anahí ser kunst i alt: i naturen, i mennesker, i dyr, i kreativiteten bak ethvert skapende uttrykk. For henne er koreografi en måte å utforske identitet på, ikke som noe fastlåst, men som en pågående metamorfose. Vi er alltid i ferd med å bli til. Det som føles usikkert eller uferdig, er ikke et nederlag, det er selve forvandlingen, slik puppen ikke er en feil, men den nødvendige veien til vinger. Ingenting forblir som det var. Alt forvandles.',
         ],
       },
       {
         heading: 'Dans og film',
         paragraphs: [
-          'Anahí er like mye filmskaper som danser. Hun har en bachelor i audiovisuell kommunikasjon fra Duoc UC i Chile, og har gjennom hele karrieren regissert og klippet dokumentarfilmer, musikk- og dansevideoer. Dokumentaren <em>Ovas de Oro</em>, der hun var medregissør og klipper, vant Gran Premio «Cora Coralina» for beste film ved FICA – Festival Internacional de Cinema e Vídeo Ambiental i Brasil, og beste dokumentar ved Festival Internacional de Cine de Valparaíso i Chile, begge i 2006. <em>Los Blue Splendor</em>, som hun filmet og klippet, vant beste nasjonale dokumentar ved In-Edit Chile, en internasjonal festival for musikkdokumentarer, i 2008. Kameraet og scenen har aldri vært atskilt for henne – det filmiske blikket former hvordan hun tenker koreografi.',
+          'Anahí er like mye filmskaper som danser. Hun har en bachelor i audiovisuell kommunikasjon fra Duoc UC i Chile, og har gjennom hele karrieren regissert og klippet dokumentarfilmer, musikk- og dansevideoer. Dokumentaren <em>Ovas de Oro</em>, der hun var medregissør og klipper, vant Gran Premio «Cora Coralina» for beste film ved FICA (Festival Internacional de Cinema e Vídeo Ambiental) i Brasil, og beste dokumentar ved Festival Internacional de Cine de Valparaíso i Chile, begge i 2006. <em>Los Blue Splendor</em>, som hun filmet og klippet, vant beste nasjonale dokumentar ved In-Edit Chile, en internasjonal festival for musikkdokumentarer, i 2008. Kameraet og scenen har aldri vært atskilt for henne. Det filmiske blikket former hvordan hun tenker koreografi.',
         ],
       },
       {
@@ -53,12 +53,12 @@ module.exports = {
   en: {
     photo: { ...heroPhoto, alt: 'Black-and-white portrait of Anahí with her head tilted back and her hair in motion', credit: 'Photo: Osvaldo Labbe (Brvjo)' },
     lead:
-      'Neither entirely Norwegian nor entirely Chilean – and never just one style. Anahí is a dancer, choreographer, visual artist and teacher with more than 20 years in flamenco.',
+      'Neither entirely Norwegian nor entirely Chilean, and never just one style. Anahí is a dancer, choreographer, visual artist and teacher with more than 20 years in flamenco.',
     sections: [
       {
         heading: 'Roots',
         paragraphs: [
-          'Anahí was born and raised in Norway, to a father from a small coastal town called Kragerø and a mother who came from Chile as a political refugee. She started ballet at the age of six, but her true joy of dancing was shaped on the house and rave scene in Norway in the late 1990s – a passion that, unlikely as it may sound, later led to flamenco.',
+          'Anahí was born and raised in Norway, to a father from a small coastal town called Kragerø and a mother who came from Chile as a political refugee. She started ballet at the age of six, but her true joy of dancing was shaped on the house and rave scene in Norway in the late 1990s, a passion that, unlikely as it may sound, later led to flamenco.',
           'At 20, she moved to Chile to reconnect with her Chilean roots, and there her cousin took her to her first flamenco class. It was love at first sight. The footwork was percussive, hypnotic, almost ritualistic. She recognised it from dancefloors, not dance schools. The singing, the tradition and the depth of it all came later. Flamenco became an obsession.',
           'She has never felt fully at home in any single category, neither entirely Norwegian nor entirely Chilean, and not, at first, a typical flamenca either. She arrived straight from the goth-rave scene, short black hair and piercings, the floral flamenco dress feeling like someone else’s costume. She went to Seville anyway, and studied intensively with some of Spain’s leading flamenco dancers. What had felt foreign became fundamental. More than 20 years later, flamenco is her artistic mother tongue, the language she thinks in, the way a writer thinks in their native language.',
         ],
@@ -66,15 +66,15 @@ module.exports = {
       {
         heading: 'Choreographic vision',
         paragraphs: [
-          'Anahí’s work as a choreographer is built on one fundamental conviction: we are always more than the label – or the box – we put ourselves in. Born between two countries, two languages and several artistic traditions, she has felt throughout her career that she is neither one thing nor the other – and has gradually come to see that this very mix, this “neither–nor”, is the strength, not the limitation.',
-          'This conviction shapes how she creates: different artistic languages – flamenco, contemporary dance, folk dance traditions, electronic music and the cinematic eye – are allowed to exist side by side in the same body and the same work, without being forced to merge into one pure style. She is driven by curiosity about the unexpected, the dark, the strange and the bizarre, and returns again and again to nature as a source of inspiration. With experimental artistic courage, she explores the boundaries of flamenco without losing her anchor in tradition.',
-          'Anahí sees art in everything: in nature, in people, in animals, in the impulse behind every act of creation. For her, choreography is a way of exploring identity – not as something fixed, but as an ongoing metamorphosis. We are always in the process of becoming. What feels uncertain or unfinished is not a failure, it is the transformation itself, the way a cocoon is not a mistake, but the necessary passage to wings. Nothing stays as it was. Everything transforms.',
+          'Anahí’s work as a choreographer is built on one fundamental conviction: we are always more than the label, or the box, we put ourselves in. Born between two countries, two languages and several artistic traditions, she has felt throughout her career that she is neither one thing nor the other, and has gradually come to see that this very mix, this “neither–nor”, is the strength, not the limitation.',
+          'This conviction shapes how she creates. Flamenco, contemporary dance, folk dance traditions, electronic music and the cinematic eye are allowed to exist side by side in the same body and the same work, without being forced to merge into one pure style. She is driven by curiosity about the unexpected, the dark, the strange and the bizarre, and returns again and again to nature as a source of inspiration. With experimental artistic courage, she explores the boundaries of flamenco without losing her anchor in tradition.',
+          'Anahí sees art in everything: in nature, in people, in animals, in the impulse behind every act of creation. For her, choreography is a way of exploring identity, not as something fixed, but as an ongoing metamorphosis. We are always in the process of becoming. What feels uncertain or unfinished is not a failure, it is the transformation itself, the way a cocoon is not a mistake, but the necessary passage to wings. Nothing stays as it was. Everything transforms.',
         ],
       },
       {
         heading: 'Dance and film',
         paragraphs: [
-          'Anahí is as much a filmmaker as a dancer. She holds a bachelor’s degree in audiovisual communication from Duoc UC in Chile, and throughout her career she has directed and edited documentaries, music videos and dance videos. The documentary <em>Ovas de Oro</em>, which she co-directed and edited, won the Grand Prize «Cora Coralina» for Best Film at FICA – the International Environmental Film and Video Festival in Brazil – and Best Documentary at the Valparaíso International Film Festival in Chile, both in 2006. <em>Los Blue Splendor</em>, which she shot and edited, won Best National Documentary at In-Edit Chile, an international music documentary festival, in 2008. The camera and the stage have never been separate for her – the cinematic eye shapes how she thinks about choreography.',
+          'Anahí is as much a filmmaker as a dancer. She holds a bachelor’s degree in audiovisual communication from Duoc UC in Chile, and throughout her career she has directed and edited documentaries, music videos and dance videos. The documentary <em>Ovas de Oro</em>, which she co-directed and edited, won the Grand Prize «Cora Coralina» for Best Film at FICA (the International Environmental Film and Video Festival in Brazil) and Best Documentary at the Valparaíso International Film Festival in Chile, both in 2006. <em>Los Blue Splendor</em>, which she shot and edited, won Best National Documentary at In-Edit Chile, an international music documentary festival, in 2008. The camera and the stage have never been separate for her. The cinematic eye shapes how she thinks about choreography.',
         ],
       },
       {

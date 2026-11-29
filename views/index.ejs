@@ -35,7 +35,9 @@
   <section class="home-legend">
     <img class="legend-bg" src="/img/ceibo-2000.jpg" srcset="/img/ceibo-1000.jpg 1000w, /img/ceibo-2000.jpg 2000w"
          sizes="100vw" alt="" loading="lazy">
-    <p><%= t.introBody[1] %></p>
+<% t.introBody[1].forEach(function (para) { %>
+    <p><%= para %></p>
+<% }) %>
     <div class="home-more">
       <a class="more-link" href="<%= url(t.lang, 'about') %>"><%= t.introMore %> <span aria-hidden="true">→</span></a>
     </div>
