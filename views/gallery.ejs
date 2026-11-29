@@ -10,7 +10,7 @@
 <% c.sections.forEach(function (s) { %>
     <section class="gallery-section" aria-labelledby="g-<%= s.key %>">
       <div class="gallery-head">
-        <h2 id="g-<%= s.key %>" class="gallery-heading"><%= s.heading %> <span class="gallery-count"><%= s.photos.length %></span></h2>
+        <h2 id="g-<%= s.key %>" class="gallery-heading"><%= s.heading %></h2>
         <div class="strip-nav" hidden>
           <button type="button" class="strip-prev" aria-label="<%= c.scrollPrev %>">‹</button>
           <button type="button" class="strip-next" aria-label="<%= c.scrollNext %>">›</button>

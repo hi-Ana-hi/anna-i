@@ -959,15 +959,6 @@ footer {
 
 .gallery-heading { margin-bottom: 0; }
 
-.gallery-count {
-  margin-left: 0.6em;
-  font-family: var(--body);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  color: var(--muted);
-  opacity: 0.7;
-}
-
 .strip-nav { display: flex; gap: 0.3rem; }
 .strip-nav[hidden] { display: none; }
 
