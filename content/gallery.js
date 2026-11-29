@@ -104,22 +104,6 @@ const sections = [
       ['tablao-with-lolacontador', 600, 336],
     ],
   },
-  {
-    key: 'portraits',
-    photos: [
-      ['photoshoot-ximena-black', 600, 400],
-      ['classic-anahi-ximena', 600, 900],
-      ['artesanaschoolchile1', 600, 900],
-      ['whitebackground-anahi-ximena', 600, 900],
-      ['artesanaschoolchile2', 600, 900],
-      ['photoshoot-ximena-black2', 600, 900],
-      ['artesanaschoolchile3', 600, 900],
-      ['funny', 600, 900],
-      ['sala-artesana', 600, 400],
-      ['artesanaschoolchile4', 600, 900],
-      ['photoshoot-ximena', 600, 900],
-    ],
-  },
 ];
 
 // Fotografer vi vet navnet på (vises i stort format)
@@ -200,7 +184,7 @@ const captions = {
   'tablao-artesana-1': ['Tablao at Artesana, Chile', 'Tablao på Artesana, Chile', 'Tablao en Artesana, Chile'],
   'tablao-artesana-2': ['Tablao at Artesana, Chile', 'Tablao på Artesana, Chile', 'Tablao en Artesana, Chile'],
   'tierra-stage': 'Tierra',
-  'student-show-2008': ['Student show, Chile, ca. 2008', 'Elevforestilling, Chile, ca. 2008', 'Muestra de alumnas, Chile, ca. 2008'],
+  'student-show-2008': ['Student show, Chile, ca. 2012', 'Elevforestilling, Chile, ca. 2012', 'Muestra de alumnas, Chile, ca. 2012'],
   'private-class': ['Private class', 'Privattime', 'Clase particular'],
   'teaching-chile': ['Teaching in Chile', 'Undervisning i Chile', 'Clases en Chile'],
   'rehearsal-students-artesana': ['Rehearsing with students – Artesana, Chile', 'Prøve med elever – Artesana, Chile', 'Ensayo con alumnas – Artesana, Chile'],

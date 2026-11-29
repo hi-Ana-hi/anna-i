@@ -38,7 +38,7 @@ module.exports = {
       {
         heading: 'Dans og film',
         paragraphs: [
-          'Anahí er like mye filmskaper som danser. Hun har en bachelor i audiovisuell kommunikasjon fra Duoc UC i Chile, og har gjennom hele karrieren regissert og klippet dokumentarfilmer, musikk- og dansevideoer. Dokumentaren <em>Ovas de Oro</em>, der hun var medregissør og klipper, vant Gran Premio «Cora Coralina» for beste film ved FICA (Festival Internacional de Cinema e Vídeo Ambiental) i Brasil, og beste dokumentar ved Festival Internacional de Cine de Valparaíso i Chile, begge i 2006. <em>Los Blue Splendor</em>, som hun filmet og klippet, vant beste nasjonale dokumentar ved In-Edit Chile, en internasjonal festival for musikkdokumentarer, i 2008. Kameraet og scenen har aldri vært atskilt for henne. Det filmiske blikket former hvordan hun tenker koreografi.',
+          'Anahí er like mye filmskaper som danser. Hun har en bachelor i audiovisuell kommunikasjon fra Duoc UC i Chile, og har gjennom hele karrieren regissert og klippet dokumentarfilmer, musikk- og dansevideoer. Dokumentaren <em>Ovas de Oro</em> (2005), der hun var medregissør og klipper, vant Gran Premio «Cora Coralina» for beste film ved FICA (Festival Internacional de Cinema e Vídeo Ambiental) i Brasil, og beste dokumentar ved Festival Internacional de Cine de Valparaíso i Chile, begge i 2006. <em>Los Blue Splendor</em>, som hun filmet og klippet, vant beste nasjonale dokumentar ved In-Edit Chile, en internasjonal festival for musikkdokumentarer, i 2008. Kameraet og scenen har aldri vært atskilt for henne. Det filmiske blikket former hvordan hun tenker koreografi.',
         ],
       },
       {
@@ -74,7 +74,7 @@ module.exports = {
       {
         heading: 'Dance and film',
         paragraphs: [
-          'Anahí is as much a filmmaker as a dancer. She holds a bachelor’s degree in audiovisual communication from Duoc UC in Chile, and throughout her career she has directed and edited documentaries, music videos and dance videos. The documentary <em>Ovas de Oro</em>, which she co-directed and edited, won the Grand Prize «Cora Coralina» for Best Film at FICA (the International Environmental Film and Video Festival in Brazil) and Best Documentary at the Valparaíso International Film Festival in Chile, both in 2006. <em>Los Blue Splendor</em>, which she shot and edited, won Best National Documentary at In-Edit Chile, an international music documentary festival, in 2008. The camera and the stage have never been separate for her. The cinematic eye shapes how she thinks about choreography.',
+          'Anahí is as much a filmmaker as a dancer. She holds a bachelor’s degree in audiovisual communication from Duoc UC in Chile, and throughout her career she has directed and edited documentaries, music videos and dance videos. The documentary <em>Ovas de Oro</em> (2005), which she co-directed and edited, won the Grand Prize «Cora Coralina» for Best Film at FICA (the International Environmental Film and Video Festival in Brazil) and Best Documentary at the Valparaíso International Film Festival in Chile, both in 2006. <em>Los Blue Splendor</em>, which she shot and edited, won Best National Documentary at In-Edit Chile, an international music documentary festival, in 2008. The camera and the stage have never been separate for her. The cinematic eye shapes how she thinks about choreography.',
         ],
       },
       {
@@ -110,7 +110,7 @@ module.exports = {
       {
         heading: 'Danza y cine',
         paragraphs: [
-          'Anahí es tan cineasta como bailaora. Tiene un Bachelor en Comunicación Audiovisual de Duoc UC, Chile, y a lo largo de su trayectoria ha dirigido y montado documentales, videos musicales y de danza. El documental <em>Ovas de Oro</em>, en el que fue codirectora y montajista, ganó el Gran Premio «Cora Coralina» a Mejor Película en el Festival Internacional de Cine y Video Ambiental (FICA) de Brasil y el premio a Mejor Documental en el Festival Internacional de Cine de Valparaíso, ambos en 2006. <em>Los Blue Splendor</em>, que filmó y montó, ganó el premio a Mejor Documental Nacional en In-Edit Chile 2008, festival internacional de cine documental musical. Para ella, la cámara y el escenario nunca han estado separados: la mirada cinematográfica da forma a su manera de pensar la coreografía.',
+          'Anahí es tan cineasta como bailaora. Tiene un Bachelor en Comunicación Audiovisual de Duoc UC, Chile, y a lo largo de su trayectoria ha dirigido y montado documentales, videos musicales y de danza. El documental <em>Ovas de Oro</em> (2005), en el que fue codirectora y montajista, ganó el Gran Premio «Cora Coralina» a Mejor Película en el Festival Internacional de Cine y Video Ambiental (FICA) de Brasil y el premio a Mejor Documental en el Festival Internacional de Cine de Valparaíso, ambos en 2006. <em>Los Blue Splendor</em>, que filmó y montó, ganó el premio a Mejor Documental Nacional en In-Edit Chile 2008, festival internacional de cine documental musical. Para ella, la cámara y el escenario nunca han estado separados: la mirada cinematográfica da forma a su manera de pensar la coreografía.',
         ],
       },
       {
