@@ -20,7 +20,7 @@ module.exports = {
     ],
   ],
   introMore: 'Más sobre Anahi',
-  instagramHeading: 'Desde mi Instagram',
+  instagramHeading: 'Instagram',
   soon: 'Página web en construcción…',
   // Sidene i menyen: adresse (slug) og navn
   pages: {
