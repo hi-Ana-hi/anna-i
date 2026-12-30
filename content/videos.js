@@ -3,6 +3,11 @@
 // Forhåndsbildet ligger i public/img/videos/yt-<id>.jpg
 
 const videos = [
+  { id: 'o-D56ZpVjng', title: 'Helvegen I', note: { en: 'Nord møter sør, work in progress', no: 'Nord møter sør, work in progress', es: 'Nord møter sør, work in progress' } },
+  { id: 'oA_ZmEgaNRc', title: 'Helvegen II', note: { en: 'Nord møter sør, work in progress', no: 'Nord møter sør, work in progress', es: 'Nord møter sør, work in progress' } },
+  { id: 'AG1Xg5FMPmk', title: 'Farruca', note: { en: 'Choreography: Anahi Sucarrat Johnsen · Sentralen 2026', no: 'Koreografi: Anahi Sucarrat Johnsen · Sentralen 2026', es: 'Coreografía: Anahi Sucarrat Johnsen · Sentralen 2026' } },
+  { id: 'KchUTbcb_V4', title: 'Soleá fragments', note: { en: 'Flamenco Trondheim 20th anniversary', no: 'Flamenco Trondheim 20-årsjubileum', es: '20 aniversario de Flamenco Trondheim' } },
+  { id: 'zBm1tAB7tf4', title: 'Tierra' },
   { id: 'hicui-F8Of8', title: 'Soleá' },
   { id: 'r1AkE27EDw4', title: 'Falseta Tarantos' },
   { id: '-trIOa1ZvBY', title: 'Entrada Tarantos' },
